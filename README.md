@@ -26,7 +26,7 @@ payments, auth, core), tied together by:
 - **Docker Compose** for reproducible local environments (Dockerized
   Postgres per service)
 - **Pytest** unit and integration coverage; OpenAPI docs per service
-- A data model designed for multi-tenancy (tenant scoping designed, never
+- A data model designed for multi-tenancy (tenant scoping designed, not yet
   enabled)
 
 ## Not yet built
