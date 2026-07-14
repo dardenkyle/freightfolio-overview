@@ -1,12 +1,12 @@
 # FreightFolio - Logistics SaaS Backend (Overview)
 
-> **Status: concluded.** FreightFolio was built in 2025 as the backend for a
-> logistics SaaS venture aimed at small freight brokerages. The venture ended
-> before launch, and development has stopped. This repo documents what was
-> built and why; the source remains private, and I'm happy to do a code
+> **Status: paused.** FreightFolio was built in 2025 as the backend for a
+> logistics SaaS venture aimed at small freight brokerages; the venture ended
+> before launch, and I may pick the project back up. This repo documents what
+> was built and why; the source remains private, and I'm happy to do a code
 > walkthrough on request.
 
-## What it was
+## What it is
 
 A modular backend for small freight brokerages: load management, invoicing,
 and payment tracking as structured API workflows, replacing the
@@ -29,13 +29,12 @@ payments, auth, core), tied together by:
 - A data model designed for multi-tenancy (tenant scoping designed, never
   enabled)
 
-## What ended up unfinished
+## Not yet built
 
 Cloud deployment, CI completion, scheduled automation (invoice generation,
-payment reminders), and the expanded analytics dashboard. The repo history
-stops where the venture did.
+payment reminders), and the expanded analytics dashboard.
 
-## What I took from it
+## What I took from building it
 
 Building production-grade auth, per-service migration discipline, and real
 domain modeling against actual business workflows. The full write-up is in
